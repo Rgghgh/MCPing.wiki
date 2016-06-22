@@ -1,4 +1,6 @@
-### Using the API
+## Using the API
+
+### Server Info
 
 ```http
 GET http://mcping.rgghgh.com/api/<SERVER ADDRESS>/<SERVER PORT>
@@ -39,4 +41,16 @@ if the server is offline, the returned json will be:
 {
   "status": "offline"
 }
+```
+
+### Favicon
+
+```http
+GET http://mcping.rgghgh.com/api/fav/<SERVER ADDRESS>/<SERVER PORT>
+```
+
+https is also available:
+
+```http
+GET https://rgghghcom.ipage.com/minecraft/mcp/api/fav/<SERVER ADDRESS>/<SERVER PORT>
 ```
