@@ -1,5 +1,3 @@
-
-***
 #### Link
 [mcping.rgghgh.com](http://mcping.rgghgh.com)
 
