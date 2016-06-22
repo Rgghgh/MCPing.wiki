@@ -17,36 +17,3 @@ This website is based on "Cookies". Make sure "Cookies" are enabled.
 * [Crafatar](https://crafatar.com/) Minecraft Player Heads API
 * [Icons8](http://icons8.com/) icon archive
 
-### Using the API
-
-`GET http://mcping.rgghgh.com/api/<SERVER ADDRESS>/<SERVER PORT>`
-
-will return a json string, for example:
-```json
-{
-  "status": "online",
-  "latency": 910.0,
-  "motd": "A Minecraft Server",
-  "version": "1.10",
-  "players": {
-    "max": 20,
-    "list": [
-      {
-        "name": "Rgghgh",
-        "id": "8354ecdd-7352-4ff4-8d79-7b22f94f94d5"
-      },
-      {
-        "name": "SuperDando",
-        "id": "70f5571e-fd78-3c6b-8ee6-19f9e37a9d8a"
-      }
-    ],
-    "online": 2
-  }
-}
-```
-if the server is offline (or not found), the returned json will be:
-```json
-{
-  "status": "offline"
-}
-```
